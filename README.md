@@ -13,7 +13,7 @@ The project is built as a full-stack application with:
 
 ## Demo
 
-The following mobile demo shows the GameGuard user flow, including the parent dashboard, game browsing, settings, language selection, and report features.
+The following mobile demo shows the GameGuard user flow, including the parent dashboard, game browsing, settings, language selection, and report features. Noted that this gif vid demo needed a 4-5 seconds to be appear here below:
 
 ![GameGuard mobile demo](./project%20gif.gif)
 
